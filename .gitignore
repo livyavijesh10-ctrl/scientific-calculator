@@ -1,0 +1,4 @@
+calculator.db
+__pycache__/
+static_old/
+.venv/
